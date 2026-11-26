@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Live Google SERP Preview &amp; Meta Length Checker — CampusStack</title>
   <meta name="description" content="Test your page title, meta description, and URL slug in a live Google SERP snippet previewer. Built for students optimizing technical SEO and CTR.">
-  <link rel="canonical" href="https://campusstack.example/serp-preview/">
+  <link rel="canonical" href="https://campusstack.vercel.app/serp-preview/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Live Google SERP Preview &amp; Meta Length Checker — CampusStack">
   <meta property="og:description" content="Preview how your portfolio or blog post appears on Google Search and validate title/meta character limits.">
-  <meta property="og:url" content="https://campusstack.example/serp-preview/">
+  <meta property="og:url" content="https://campusstack.vercel.app/serp-preview/">
   <meta property="og:site_name" content="CampusStack">
   <meta name="twitter:card" content="summary">
 
@@ -25,7 +25,7 @@
       {
         "@type": "WebApplication",
         "name": "CampusStack Google SERP Preview & Meta Checker",
-        "url": "https://campusstack.example/serp-preview/",
+        "url": "https://campusstack.vercel.app/serp-preview/",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "All",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
@@ -33,12 +33,21 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campusstack.example/" },
-          { "@type": "ListItem", "position": 2, "name": "SERP Preview", "item": "https://campusstack.example/serp-preview/" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campusstack.vercel.app/" },
+          { "@type": "ListItem", "position": 2, "name": "SERP Preview", "item": "https://campusstack.vercel.app/serp-preview/" }
         ]
       }
     ]
   }
+  </script>
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K1BSRH05W9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K1BSRH05W9');
   </script>
 </head>
 <body>
@@ -89,7 +98,7 @@
           </div>
           <div class="form-group">
             <label for="serp-url-input">Page URL</label>
-            <input id="serp-url-input" class="form-control" type="text" value="https://campusstack.example/blog/build-rank-student-tech-portfolio-seo/">
+            <input id="serp-url-input" class="form-control" type="text" value="https://campusstack.vercel.app/blog/build-rank-student-tech-portfolio-seo/">
           </div>
           <div class="form-group">
             <label for="serp-desc-input">Meta Description <span id="desc-count" class="meta-count">0 / 155</span></label>
@@ -108,7 +117,7 @@
               <span class="serp-favicon" aria-hidden="true">CS</span>
               <div>
                 <div class="serp-site-name" id="serp-preview-domain">campusstack.example</div>
-                <div class="serp-url" id="serp-preview-url">https://campusstack.example &rsaquo; blog &rsaquo; build-rank-student-tech-portfolio-seo</div>
+                <div class="serp-url" id="serp-preview-url">https://campusstack.vercel.app &rsaquo; blog &rsaquo; build-rank-student-tech-portfolio-seo</div>
               </div>
             </div>
             <div class="serp-title" id="serp-preview-title"></div>
