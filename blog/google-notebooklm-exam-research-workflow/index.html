@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google NotebookLM for Technical Research &amp; Exam Synthesis — CampusStack</title>
+  <meta name="description" content="How B.Tech CSE students can use Google NotebookLM's free tier (100 notebooks, 50 sources each) to synthesize research papers, lecture PDFs, and viva prep.">
+  <link rel="canonical" href="https://campusstack.example/blog/google-notebooklm-exam-research-workflow/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Google NotebookLM for Technical Research &amp; Exam Synthesis">
+  <meta property="og:description" content="Build source-grounded study notebooks using PDFs, YouTube lectures, mind maps, and Audio Overviews on the free tier.">
+  <meta property="og:url" content="https://campusstack.example/blog/google-notebooklm-exam-research-workflow/">
+  <meta property="og:site_name" content="CampusStack">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Google NotebookLM for Technical Research & Exam Synthesis",
+        "description": "A source-grounded workflow for engineering students using Google NotebookLM's free tier.",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-11-26",
+        "author": { "@type": "Organization", "name": "CampusStack", "url": "https://campusstack.example/" },
+        "publisher": { "@type": "Organization", "name": "CampusStack", "url": "https://campusstack.example/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campusstack.example/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://campusstack.example/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Google NotebookLM Workflow", "item": "https://campusstack.example/blog/google-notebooklm-exam-research-workflow/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="progress-bar" id="reading-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="CampusStack Home">
+        <span class="brand-icon" aria-hidden="true">CS</span>
+        <span>CampusStack</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/prompt-builder/">Prompt Builder</a></li>
+          <li><a href="/serp-preview/">SERP Preview</a></li>
+          <li><a href="/blog/" aria-current="page">Blog</a></li>
+          <li><a href="/about/">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li aria-current="page">Google NotebookLM Workflow</li>
+      </ol>
+    </nav>
+
+    <div class="article-wrap">
+      <aside class="toc-box" aria-label="Table of Contents">
+        <h2>Table of Contents</h2>
+        <ul>
+          <li><a href="#why-rag-matters">1. Why Source-Grounded AI Matters</a></li>
+          <li><a href="#free-tier-limits">2. Free Tier Quotas &amp; Formats</a></li>
+          <li><a href="#capstone-workflow">3. Capstone &amp; Literature Review Setup</a></li>
+          <li><a href="#exam-synthesis">4. Mind Maps, Quizzes &amp; Audio Overviews</a></li>
+        </ul>
+      </aside>
+
+      <article class="article-body">
+        <h1>Google NotebookLM for Technical Research &amp; Exam Synthesis</h1>
+        <div class="article-meta">
+          <span>By <strong>CampusStack Editorial</strong></span>
+          <span>Published: <time datetime="2026-11-26">26 November 2026</time></span>
+          <span>Reading Time: ~5 min</span>
+        </div>
+
+        <p>Standard chatbots often hallucinate formulas, RFC details, or research paper citations when you ask open-ended engineering questions. <strong>Google NotebookLM</strong> solves this by acting as a Retrieval-Augmented Generation (RAG) workspace grounded strictly in the documents you upload—making it ideal for B.Tech literature reviews, IEEE paper breakdowns, and end-semester exam prep.</p>
+
+        <h2 id="why-rag-matters">1. Source-Grounded Answers with Inline Citations</h2>
+        <p>Every response in NotebookLM includes clickable inline citations pointing back to the exact paragraph in your uploaded PDF, Google Doc, or lecture transcript. Additionally, personal files and queries in NotebookLM are not used to train Google's public AI models.</p>
+
+        <h2 id="free-tier-limits">2. Free Tier Quotas &amp; Supported Sources</h2>
+        <p>On the free tier (no credit card required), students get generous limits:</p>
+        <ul>
+          <li><strong>Up to 100 Notebooks:</strong> Create one dedicated notebook per university course or capstone module.</li>
+          <li><strong>Up to 50 Sources per Notebook:</strong> Mix textbook chapters (PDF), Google Docs, web URLs, and YouTube lecture transcripts in the same workspace.</li>
+          <li><strong>Audio Overviews:</strong> Generate podcast-style spoken summaries (around 3 generations per day on the standard free tier) to revise while commuting.</li>
+        </ul>
+
+        <h2 id="capstone-workflow">3. Structuring a Final-Year Capstone Literature Review</h2>
+        <ol>
+          <li>Download 10–15 core IEEE/arXiv PDFs for your B.Tech major project and upload them into a single notebook.</li>
+          <li>Ask NotebookLM to generate a comparison table of methodologies, datasets, and reported accuracy/latency metrics across all uploaded papers.</li>
+          <li>Save the cited table into your <a href="/blog/notion-education-plan-engineering-workspace/">Notion Education workspace</a> to track research gaps.</li>
+        </ol>
+
+        <h2 id="exam-synthesis">4. Flashcards, Mind Maps &amp; Viva Prep</h2>
+        <p>Use the built-in Studio tools—<strong>Mind Maps</strong>, <strong>Study Guides</strong>, <strong>Flashcards</strong>, and <strong>Quizzes</strong>—to turn dense operating systems or compiler design slides into active recall drills. Need custom system-prompt templates for external LLMs? Check our <a href="/prompt-builder/">Prompt Engineering Workbench</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="footer-brand"><span class="brand-icon" aria-hidden="true">CS</span><span>CampusStack</span></a>
+          <p class="footer-desc">A technical AI &amp; portfolio engineering hub for Computer Science students. Verified free-tier stacks, prompt tools, and search-ready deployment guides.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tools &amp; Workbench</h3>
+          <ul>
+            <li><a href="/prompt-builder/">Prompt Engineering Workbench</a></li>
+            <li><a href="/serp-preview/">Google SERP Previewer</a></li>
+            <li><a href="/schema-generator/">JSON-LD Schema Generator</a></li>
+            <li><a href="/#tools">Free Student AI Stack</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Student Stack Guides</h3>
+          <ul>
+            <li><a href="/blog/github-copilot-student-setup-workflow/">GitHub Copilot Student</a></li>
+            <li><a href="/blog/google-notebooklm-exam-research-workflow/">Google NotebookLM</a></li>
+            <li><a href="/blog/notion-education-plan-engineering-workspace/">Notion Education OS</a></li>
+            <li><a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Vercel &amp; Cloudflare Pages</a></li>
+            <li><a href="/blog/azure-for-students-cloud-credits-guide/">Azure $100 Credits Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Platform &amp; SEO</h3>
+          <ul>
+            <li><a href="/blog/build-rank-student-tech-portfolio-seo/">Portfolio SEO Playbook</a></li>
+            <li><a href="/blog/">All Engineering Guides &rarr;</a></li>
+            <li><a href="/about/">About &amp; Team</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 CampusStack. Built by <strong>Mehul Aggarwal</strong> &amp; <strong>Anshmeet Giri</strong> (B.Tech CSE).</div>
+        <div class="footer-badges">
+          <span>Zero Paid Dependencies</span>
+          <span>Valid JSON-LD Schemas</span>
+          <span>Core Web Vitals Ready</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

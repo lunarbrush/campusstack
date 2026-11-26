@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering &amp; SEO Blog — CampusStack</title>
+  <meta name="description" content="In-depth technical guides for 4th-year engineering students on AI coding workflows, NotebookLM research, Notion semester systems, static deployment, and portfolio SEO.">
+  <link rel="canonical" href="https://campusstack.example/blog/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Engineering &amp; SEO Blog — CampusStack">
+  <meta property="og:description" content="Technical walkthroughs on free student AI tools, cloud credits, and search-engine optimization for developer portfolios.">
+  <meta property="og:url" content="https://campusstack.example/blog/">
+  <meta property="og:site_name" content="CampusStack">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "name": "CampusStack Engineering & SEO Blog",
+        "url": "https://campusstack.example/blog/",
+        "description": "Technical guides on free AI tools, cloud infrastructure, and SEO for computer science students."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campusstack.example/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://campusstack.example/blog/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="CampusStack Home">
+        <span class="brand-icon" aria-hidden="true">CS</span>
+        <span>CampusStack</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/prompt-builder/">Prompt Builder</a></li>
+          <li><a href="/serp-preview/">SERP Preview</a></li>
+          <li><a href="/blog/" aria-current="page">Blog</a></li>
+          <li><a href="/about/">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Blog</li>
+      </ol>
+    </nav>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h1>Engineering &amp; Technical SEO Guides</h1>
+          <p>Dedicated deep-dive playbooks for each tool in the student developer stack.</p>
+        </div>
+      </div>
+
+      <div class="blog-controls">
+        <input id="blog-search" class="form-control search-input" type="search" placeholder="Search guides (e.g., Copilot, Azure, CWV, Schema)..." aria-label="Search blog articles">
+        <div class="filter-tabs" role="group" aria-label="Filter blog guides by topic">
+          <button class="filter-btn blog-filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn blog-filter-btn" type="button" data-filter="seo">SEO</button>
+          <button class="filter-btn blog-filter-btn" type="button" data-filter="coding">Coding</button>
+          <button class="filter-btn blog-filter-btn" type="button" data-filter="study">Study</button>
+          <button class="filter-btn blog-filter-btn" type="button" data-filter="cloud">Cloud &amp; Hosting</button>
+        </div>
+      </div>
+
+      <div class="bento-grid" id="blog-grid">
+        <article class="card" data-category="seo" data-search="seo portfolio schema gsc ga4 core web vitals seonalabs">
+          <div>
+            <div class="card-top">
+              <span class="tag">Flagship SEO Guide</span>
+              <span class="tag tag-free">7 min read</span>
+            </div>
+            <h3><a href="/blog/build-rank-student-tech-portfolio-seo/">How Engineering Students Can Build &amp; Rank a Free Tech Portfolio</a></h3>
+            <p>Complete walkthrough covering keyword intent, JSON-LD Schema, Core Web Vitals, GSC, and GA4 on static hosting.</p>
+          </div>
+          <div class="card-meta">
+            <span>SEO &amp; Architecture</span>
+            <a href="/blog/build-rank-student-tech-portfolio-seo/">Read guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="coding" data-search="github copilot student developer pack vscode neovim jetbrains">
+          <div>
+            <div class="card-top">
+              <span class="tag">Coding</span>
+              <span class="tag tag-free">5 min read</span>
+            </div>
+            <h3><a href="/blog/github-copilot-student-setup-workflow/">GitHub Copilot Student: Verification, IDE Setup &amp; Credit Strategy</a></h3>
+            <p>How to verify via GitHub Education, configure VS Code/Neovim completions, and avoid burning monthly chat credits.</p>
+          </div>
+          <div class="card-meta">
+            <span>Developer Tools</span>
+            <a href="/blog/github-copilot-student-setup-workflow/">Read guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="study" data-search="notebooklm rag pdf research exam audio overviews mind maps">
+          <div>
+            <div class="card-top">
+              <span class="tag">Study &amp; Research</span>
+              <span class="tag tag-free">5 min read</span>
+            </div>
+            <h3><a href="/blog/google-notebooklm-exam-research-workflow/">Google NotebookLM for Technical Research &amp; Exam Synthesis</a></h3>
+            <p>Organize up to 50 PDFs and lecture transcripts per notebook to generate grounded mind maps, flashcards, and Audio Overviews.</p>
+          </div>
+          <div class="card-meta">
+            <span>Research Workflow</span>
+            <a href="/blog/google-notebooklm-exam-research-workflow/">Read guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="study" data-search="notion education dsa tracker placement capstone kanban">
+          <div>
+            <div class="card-top">
+              <span class="tag">Productivity</span>
+              <span class="tag tag-free">5 min read</span>
+            </div>
+            <h3><a href="/blog/notion-education-plan-engineering-workspace/">Notion Education Plan: Building a 4th-Year CSE &amp; Placement OS</a></h3>
+            <p>Claim the free Education workspace and structure relational databases for DSA prep, final-year project sprints, and applications.</p>
+          </div>
+          <div class="card-meta">
+            <span>Workspace Systems</span>
+            <a href="/blog/notion-education-plan-engineering-workspace/">Read guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="cloud" data-search="vercel cloudflare pages static hosting pagespeed ssl cache headers">
+          <div>
+            <div class="card-top">
+              <span class="tag">Deployment</span>
+              <span class="tag tag-free">6 min read</span>
+            </div>
+            <h3><a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Vercel &amp; Cloudflare Pages: Zero-VPS Static Hosting for 95+ PageSpeed</a></h3>
+            <p>Configure clean URLs, immutable cache headers, DNS/SSL, and edge routing without paying for a virtual private server.</p>
+          </div>
+          <div class="card-meta">
+            <span>Infrastructure &amp; CWV</span>
+            <a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Read guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="cloud" data-search="microsoft azure students 100 credits serverless cosmos db">
+          <div>
+            <div class="card-top">
+              <span class="tag">Cloud Credits</span>
+              <span class="tag tag-free">5 min read</span>
+            </div>
+            <h3><a href="/blog/azure-for-students-cloud-credits-guide/">Microsoft Azure for Students: Stretching $100 Credits for Capstone Projects</a></h3>
+            <p>Deploy serverless APIs, vector/SQL sandboxes, and CI/CD pipelines without a credit card while protecting your student balance.</p>
+          </div>
+          <div class="card-meta">
+            <span>Cloud Architecture</span>
+            <a href="/blog/azure-for-students-cloud-credits-guide/">Read guide &rarr;</a>
+          </div>
+        </article>
+      </div>
+      <div id="blog-empty" class="empty-state" hidden>No matching guides found. Try another keyword or reset the filter to <strong>All</strong>.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="footer-brand"><span class="brand-icon" aria-hidden="true">CS</span><span>CampusStack</span></a>
+          <p class="footer-desc">A technical AI &amp; portfolio engineering hub for Computer Science students. Verified free-tier stacks, prompt tools, and search-ready deployment guides.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tools &amp; Workbench</h3>
+          <ul>
+            <li><a href="/prompt-builder/">Prompt Engineering Workbench</a></li>
+            <li><a href="/serp-preview/">Google SERP Previewer</a></li>
+            <li><a href="/schema-generator/">JSON-LD Schema Generator</a></li>
+            <li><a href="/#tools">Free Student AI Stack</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Student Stack Guides</h3>
+          <ul>
+            <li><a href="/blog/github-copilot-student-setup-workflow/">GitHub Copilot Student</a></li>
+            <li><a href="/blog/google-notebooklm-exam-research-workflow/">Google NotebookLM</a></li>
+            <li><a href="/blog/notion-education-plan-engineering-workspace/">Notion Education OS</a></li>
+            <li><a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Vercel &amp; Cloudflare Pages</a></li>
+            <li><a href="/blog/azure-for-students-cloud-credits-guide/">Azure $100 Credits Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Platform &amp; SEO</h3>
+          <ul>
+            <li><a href="/blog/build-rank-student-tech-portfolio-seo/">Portfolio SEO Playbook</a></li>
+            <li><a href="/blog/">All Engineering Guides &rarr;</a></li>
+            <li><a href="/about/">About &amp; Team</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 CampusStack. Built by <strong>Mehul Aggarwal</strong> &amp; <strong>Anshmeet Giri</strong> (B.Tech CSE).</div>
+        <div class="footer-badges">
+          <span>Zero Paid Dependencies</span>
+          <span>Valid JSON-LD Schemas</span>
+          <span>Core Web Vitals Ready</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

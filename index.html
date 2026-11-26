@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusStack — Free AI Tools &amp; Tech Portfolio Hub for Students</title>
+  <meta name="description" content="Discover verified free AI tools, student developer perks, an interactive prompt builder, and SEO portfolio guides built for engineering and college students.">
+  <link rel="canonical" href="https://campusstack.example/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- OpenGraph & Social Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CampusStack — Free AI Tools &amp; Tech Portfolio Hub for Students">
+  <meta property="og:description" content="Curated free AI workflows, student developer packs, and step-by-step guides to build and rank your tech portfolio.">
+  <meta property="og:url" content="https://campusstack.example/">
+  <meta property="og:site_name" content="CampusStack">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CampusStack — Free AI Tools &amp; Tech Portfolio Hub for Students">
+  <meta name="twitter:description" content="Curated free AI workflows and SEO portfolio guides for college students.">
+
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+
+  <!-- JSON-LD Schema: Organization & WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "CampusStack",
+        "url": "https://campusstack.example/",
+        "description": "A student-focused hub curating verified free AI tools, prompt workflows, and technical SEO guides for building developer portfolios."
+      },
+      {
+        "@type": "WebSite",
+        "name": "CampusStack",
+        "url": "https://campusstack.example/",
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics 4 (Replace G-XXXXXXXXXX with your GA4 Measurement ID) -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="CampusStack Home">
+        <span class="brand-icon" aria-hidden="true">CS</span>
+        <span>CampusStack</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/" aria-current="page">Home</a></li>
+          <li><a href="/prompt-builder/">Prompt Builder</a></li>
+          <li><a href="/serp-preview/">SERP Preview</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about/">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme" title="Toggle theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="badge">100% Free-Tier Verified for College Students</span>
+      <h1>Free AI Tools &amp; Tech Portfolio Guides for Students</h1>
+      <p>Build faster, study smarter, and rank your developer portfolio on Google using verified free-tier AI workflows—with zero paid subscriptions.</p>
+      <div class="btn-group">
+        <a href="/blog/build-rank-student-tech-portfolio-seo/" class="btn btn-primary">Read the SEO Portfolio Guide</a>
+        <a href="/prompt-builder/" class="btn btn-secondary">Try Prompt Builder Tool</a>
+      </div>
+    </section>
+
+    <section class="container" aria-label="Platform Highlights">
+      <div class="stats-strip">
+        <div class="stat-card">
+          <strong>6+</strong>
+          <span>Verified Free AI Tools</span>
+        </div>
+        <div class="stat-card">
+          <strong>₹0</strong>
+          <span>Subscription Cost Required</span>
+        </div>
+        <div class="stat-card">
+          <strong>100%</strong>
+          <span>Client-Side Fast Static Hub</span>
+        </div>
+        <div class="stat-card">
+          <strong>1,600+</strong>
+          <span>Words in Our Flagship Guide</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="tools">
+      <div class="section-header">
+        <div>
+          <h2>Curated Free AI Stack for Students</h2>
+          <p>Filter tools by your current college workflow—coding, research notes, or career prep.</p>
+        </div>
+        <div class="filter-tabs" role="group" aria-label="Filter tools by category">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="coding">Coding</button>
+          <button class="filter-btn" type="button" data-filter="study">Study &amp; Notes</button>
+          <button class="filter-btn" type="button" data-filter="career">Portfolio &amp; Career</button>
+        </div>
+      </div>
+
+      <div class="bento-grid" id="tools-grid">
+        <article class="card" data-category="coding">
+          <div>
+            <div class="card-top">
+              <span class="tag">Coding</span>
+              <span class="tag tag-free">Free w/ Student ID</span>
+            </div>
+            <h3>GitHub Copilot Student</h3>
+            <p>Verified students receive the Copilot Student plan through the GitHub Student Developer Pack, unlocking unlimited code completions in VS Code, JetBrains, and Neovim plus monthly AI chat credits.</p>
+          </div>
+          <div class="card-meta">
+            <span>Requires: College ID / Email</span>
+            <a href="/blog/github-copilot-student-setup-workflow/">Read Copilot guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="study">
+          <div>
+            <div class="card-top">
+              <span class="tag">Study &amp; Notes</span>
+              <span class="tag tag-free">Free Tier</span>
+            </div>
+            <h3>Google NotebookLM</h3>
+            <p>Upload up to 50 PDFs, Google Docs, or YouTube lecture links per notebook (up to 100 notebooks) to generate grounded study guides, flashcards, quizzes, mind maps, and Audio Overviews.</p>
+          </div>
+          <div class="card-meta">
+            <span>No credit card needed</span>
+            <a href="/blog/google-notebooklm-exam-research-workflow/">NotebookLM workflow &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="study">
+          <div>
+            <div class="card-top">
+              <span class="tag">Study &amp; Notes</span>
+              <span class="tag tag-free">Education Plan</span>
+            </div>
+            <h3>Notion Education Plan</h3>
+            <p>Students with an accredited school email get Notion's upgraded workspace for organizing semester notes, project roadmaps, and AI-assisted summaries in one searchable place.</p>
+          </div>
+          <div class="card-meta">
+            <span>Requires: .edu / college email</span>
+            <a href="/blog/notion-education-plan-engineering-workspace/">Workspace setup &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="coding">
+          <div>
+            <div class="card-top">
+              <span class="tag">Coding</span>
+              <span class="tag tag-free">Free Hosting</span>
+            </div>
+            <h3>Vercel &amp; Cloudflare Pages</h3>
+            <p>Deploy static HTML, CSS, JavaScript, or portfolio builds straight from GitHub with automatic HTTPS, global CDN caching, and zero VPS maintenance costs.</p>
+          </div>
+          <div class="card-meta">
+            <span>Ideal for Core Web Vitals</span>
+            <a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Deployment guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="career">
+          <div>
+            <div class="card-top">
+              <span class="tag">Portfolio &amp; Career</span>
+              <span class="tag tag-free">Built-in Tool</span>
+            </div>
+            <h3>CampusStack Prompt Builder</h3>
+            <p>Generate XML-delimited, senior-engineer-grade prompts for root-cause debugging, CS note synthesis, XYZ resume bullets, and technical SEO audits—100% in your browser.</p>
+          </div>
+          <div class="card-meta">
+            <span>Zero sign-up required</span>
+            <a href="/prompt-builder/">Open workbench &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="career">
+          <div>
+            <div class="card-top">
+              <span class="tag">Portfolio &amp; Career</span>
+              <span class="tag tag-free">Free Credits</span>
+            </div>
+            <h3>Microsoft Azure for Students</h3>
+            <p>Part of the student ecosystem offering $100 in cloud credits and free-tier app services—useful when you outgrow static sites and need APIs or student ML sandboxes.</p>
+          </div>
+          <div class="card-meta">
+            <span>No credit card for starter</span>
+            <a href="/blog/azure-for-students-cloud-credits-guide/">Azure credits guide &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="toolkit">
+      <div class="section-header">
+        <div>
+          <h2>Built-In Engineering &amp; SEO Toolkit</h2>
+          <p>Three zero-backend browser utilities designed for 4th-year CSE projects and portfolio optimization.</p>
+        </div>
+      </div>
+      <div class="bento-grid">
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag tag-free">Client-Side</span>
+            </div>
+            <h3>Prompt Engineering Workbench</h3>
+            <p>Generate XML-delimited, senior-level prompts for root-cause debugging, source-grounded CS notes, XYZ resume bullets, and technical SEO audits.</p>
+          </div>
+          <div class="card-meta">
+            <span>3 Reasoning Depths</span>
+            <a href="/prompt-builder/">Open Workbench &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="tag">Search Snippets</span>
+              <span class="tag tag-free">Live Preview</span>
+            </div>
+            <h3>Google SERP Preview &amp; Meta Checker</h3>
+            <p>Test your page title, meta description, and URL slug in real time with truncation warnings and target keyword checks before deploying.</p>
+          </div>
+          <div class="card-meta">
+            <span>CTR &amp; Length Audit</span>
+            <a href="/serp-preview/">Open SERP Tool &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="tag">Structured Data</span>
+              <span class="tag tag-free">Rich Results</span>
+            </div>
+            <h3>JSON-LD Schema Generator</h3>
+            <p>Generate valid, copy-ready Schema.org <code>Article</code>, <code>Person</code>, and <code>WebSite</code> JSON-LD scripts for Google Rich Results.</p>
+          </div>
+          <div class="card-meta">
+            <span>1-Click Copy</span>
+            <a href="/schema-generator/">Open Schema Tool &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="featured-box">
+        <div>
+          <span class="badge">Featured In-Depth Guide</span>
+          <h2>How Engineering Students Can Build &amp; Rank a Free Tech Portfolio</h2>
+          <p>Most student portfolios sit invisible on page 10 of Google. Learn how to pair free AI workflows with clean technical SEO, JSON-LD schema, and fast static hosting so recruiters actually find your work.</p>
+          <a href="/blog/build-rank-student-tech-portfolio-seo/" class="btn btn-primary">Read the Complete Guide</a>
+        </div>
+        <div class="featured-checklist">
+          <strong>Inside this guide:</strong>
+          <ul>
+            <li>Free AI stack comparison for college students</li>
+            <li>On-page SEO &amp; JSON-LD Schema checklist</li>
+            <li>Zero-cost static hosting for 95+ PageSpeed</li>
+            <li>Google Search Console &amp; GA4 verification steps</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="faq">
+      <div class="section-header">
+        <div>
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers about student eligibility, free tiers, and SEO basics.</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Do I need a credit card to use these student AI tools?</span>
+            <span aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            No. Tools like Google NotebookLM, Vercel, Cloudflare Pages, and the GitHub Student Developer Pack (using your university email or student ID) do not require a credit card to get started on their free or student tiers.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Why build a static portfolio instead of a heavy template?</span>
+            <span aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            Static HTML, CSS, and lightweight JavaScript sites load almost instantly, avoid render-blocking scripts, and score high on Core Web Vitals (LCP, INP, CLS)—making them easier for search engines to crawl and rank.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Does CampusStack store the prompts I type in the Prompt Builder?</span>
+            <span aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            No. Our Prompt Builder runs 100% client-side inside your browser. Nothing is sent to a backend database.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="footer-brand"><span class="brand-icon" aria-hidden="true">CS</span><span>CampusStack</span></a>
+          <p class="footer-desc">A technical AI &amp; portfolio engineering hub for Computer Science students. Verified free-tier stacks, prompt tools, and search-ready deployment guides.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tools &amp; Workbench</h3>
+          <ul>
+            <li><a href="/prompt-builder/">Prompt Engineering Workbench</a></li>
+            <li><a href="/serp-preview/">Google SERP Previewer</a></li>
+            <li><a href="/schema-generator/">JSON-LD Schema Generator</a></li>
+            <li><a href="/#tools">Free Student AI Stack</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Student Stack Guides</h3>
+          <ul>
+            <li><a href="/blog/github-copilot-student-setup-workflow/">GitHub Copilot Student</a></li>
+            <li><a href="/blog/google-notebooklm-exam-research-workflow/">Google NotebookLM</a></li>
+            <li><a href="/blog/notion-education-plan-engineering-workspace/">Notion Education OS</a></li>
+            <li><a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Vercel &amp; Cloudflare Pages</a></li>
+            <li><a href="/blog/azure-for-students-cloud-credits-guide/">Azure $100 Credits Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Platform &amp; SEO</h3>
+          <ul>
+            <li><a href="/blog/build-rank-student-tech-portfolio-seo/">Portfolio SEO Playbook</a></li>
+            <li><a href="/blog/">All Engineering Guides &rarr;</a></li>
+            <li><a href="/about/">About &amp; Team</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 CampusStack. Built by <strong>Mehul Aggarwal</strong> &amp; <strong>Anshmeet Giri</strong> (B.Tech CSE).</div>
+        <div class="footer-badges">
+          <span>Zero Paid Dependencies</span>
+          <span>Valid JSON-LD Schemas</span>
+          <span>Core Web Vitals Ready</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student AI Prompt Builder — CampusStack</title>
+  <meta name="description" content="Free client-side AI prompt generator for college students. Create structured prompts for debugging code, summarizing study notes, ATS resumes, and portfolio SEO.">
+  <link rel="canonical" href="https://campusstack.example/prompt-builder/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- OpenGraph & Social Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Student AI Prompt Builder — CampusStack">
+  <meta property="og:description" content="Generate structured prompts for coding, exam prep, resume bullets, and portfolio SEO directly in your browser.">
+  <meta property="og:url" content="https://campusstack.example/prompt-builder/">
+  <meta property="og:site_name" content="CampusStack">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+
+  <!-- JSON-LD Schema: WebApplication & BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "CampusStack Student AI Prompt Builder",
+        "url": "https://campusstack.example/prompt-builder/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campusstack.example/" },
+          { "@type": "ListItem", "position": 2, "name": "Prompt Builder", "item": "https://campusstack.example/prompt-builder/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics 4 (Replace G-XXXXXXXXXX with your GA4 Measurement ID) -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="CampusStack Home">
+        <span class="brand-icon" aria-hidden="true">CS</span>
+        <span>CampusStack</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/prompt-builder/" aria-current="page">Prompt Builder</a></li>
+          <li><a href="/serp-preview/">SERP Preview</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about/">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Prompt Builder</li>
+      </ol>
+    </nav>
+
+    <section class="section">
+      <h1>Prompt Engineering Workbench</h1>
+      <p>Generate XML-delimited, constraint-driven prompts built to senior engineering standards—for root-cause debugging, CS exam synthesis, XYZ-formula resume bullets, and technical SEO audits.</p>
+
+      <div class="tool-grid">
+        <form class="panel" id="prompt-form">
+          <h2>1. Configure Prompt Spec</h2>
+          <div class="form-group">
+            <label for="task-type">Workflow Role</label>
+            <select id="task-type" class="form-control">
+              <option value="debug">Staff Engineer — Root-Cause Debugging</option>
+              <option value="notes">Principal CS Educator — Source-Grounded Synthesis</option>
+              <option value="resume">Hiring Manager — XYZ-Formula Resume Bullets</option>
+              <option value="seo">Technical SEO Architect — Crawl &amp; CWV Audit</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="depth-level">Reasoning &amp; Output Depth</label>
+            <select id="depth-level" class="form-control">
+              <option value="deep">Deep Technical Analysis (Complexity + Trade-offs)</option>
+              <option value="viva">4th-Year Viva / Interview Ready (Q&amp;A + Follow-ups)</option>
+              <option value="concise">Concise Diff-First (&lt;120 words/section)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="topic-input">Subject, Tech Stack, or Target Keyword</label>
+            <input id="topic-input" class="form-control" type="text" placeholder="e.g., Node.js event loop, Raft consensus, or Next.js SSR">
+          </div>
+          <div class="form-group">
+            <label for="context-input">Input Artifact (Stack Trace / Notes / HTML Draft)</label>
+            <textarea id="context-input" class="form-control" rows="5" placeholder="Paste your error trace, architecture notes, or HTML metadata..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Generate Structured Prompt</button>
+        </form>
+
+        <div class="panel">
+          <h2>2. Copy-Ready Output</h2>
+          <pre id="prompt-output" class="prompt-output" aria-live="polite"></pre>
+          <div style="display:flex; align-items:center; gap:1rem; margin-top:1rem;">
+            <button type="button" id="copy-prompt-btn" class="btn btn-secondary">Copy Prompt</button>
+            <span id="copy-status" style="font-size:0.9rem; color:var(--success); font-weight:600;" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-top:2rem;">
+        <strong>Next Step:</strong> Want to showcase the projects you build on Google? Read our <a href="/blog/build-rank-student-tech-portfolio-seo/">complete SEO guide for student tech portfolios</a> or browse our <a href="/">free AI tools list</a>.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="footer-brand"><span class="brand-icon" aria-hidden="true">CS</span><span>CampusStack</span></a>
+          <p class="footer-desc">A technical AI &amp; portfolio engineering hub for Computer Science students. Verified free-tier stacks, prompt tools, and search-ready deployment guides.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tools &amp; Workbench</h3>
+          <ul>
+            <li><a href="/prompt-builder/">Prompt Engineering Workbench</a></li>
+            <li><a href="/serp-preview/">Google SERP Previewer</a></li>
+            <li><a href="/schema-generator/">JSON-LD Schema Generator</a></li>
+            <li><a href="/#tools">Free Student AI Stack</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Student Stack Guides</h3>
+          <ul>
+            <li><a href="/blog/github-copilot-student-setup-workflow/">GitHub Copilot Student</a></li>
+            <li><a href="/blog/google-notebooklm-exam-research-workflow/">Google NotebookLM</a></li>
+            <li><a href="/blog/notion-education-plan-engineering-workspace/">Notion Education OS</a></li>
+            <li><a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Vercel &amp; Cloudflare Pages</a></li>
+            <li><a href="/blog/azure-for-students-cloud-credits-guide/">Azure $100 Credits Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Platform &amp; SEO</h3>
+          <ul>
+            <li><a href="/blog/build-rank-student-tech-portfolio-seo/">Portfolio SEO Playbook</a></li>
+            <li><a href="/blog/">All Engineering Guides &rarr;</a></li>
+            <li><a href="/about/">About &amp; Team</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 CampusStack. Built by <strong>Mehul Aggarwal</strong> &amp; <strong>Anshmeet Giri</strong> (B.Tech CSE).</div>
+        <div class="footer-badges">
+          <span>Zero Paid Dependencies</span>
+          <span>Valid JSON-LD Schemas</span>
+          <span>Core Web Vitals Ready</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

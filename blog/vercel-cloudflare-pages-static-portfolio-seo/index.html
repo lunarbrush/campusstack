@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vercel &amp; Cloudflare Pages: Zero-VPS Static Hosting for 95+ PageSpeed — CampusStack</title>
+  <meta name="description" content="Deploy a fast static student portfolio on Vercel or Cloudflare Pages with clean URLs, immutable asset caching, HTTPS, and zero VPS cost.">
+  <link rel="canonical" href="https://campusstack.example/blog/vercel-cloudflare-pages-static-portfolio-seo/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Vercel &amp; Cloudflare Pages: Zero-VPS Static Hosting for 95+ PageSpeed">
+  <meta property="og:description" content="Configure clean URLs, HTTP cache headers, and edge HTTPS on Vercel and Cloudflare Pages for top Core Web Vitals.">
+  <meta property="og:url" content="https://campusstack.example/blog/vercel-cloudflare-pages-static-portfolio-seo/">
+  <meta property="og:site_name" content="CampusStack">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Vercel & Cloudflare Pages: Zero-VPS Static Hosting for 95+ PageSpeed",
+        "description": "How engineering students can deploy high-speed static websites on Vercel or Cloudflare Pages without a paid VPS.",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-11-26",
+        "author": { "@type": "Organization", "name": "CampusStack", "url": "https://campusstack.example/" },
+        "publisher": { "@type": "Organization", "name": "CampusStack", "url": "https://campusstack.example/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campusstack.example/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://campusstack.example/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Vercel & Cloudflare Static Hosting", "item": "https://campusstack.example/blog/vercel-cloudflare-pages-static-portfolio-seo/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="progress-bar" id="reading-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="CampusStack Home">
+        <span class="brand-icon" aria-hidden="true">CS</span>
+        <span>CampusStack</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/prompt-builder/">Prompt Builder</a></li>
+          <li><a href="/serp-preview/">SERP Preview</a></li>
+          <li><a href="/blog/" aria-current="page">Blog</a></li>
+          <li><a href="/about/">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li aria-current="page">Vercel &amp; Cloudflare Static Hosting</li>
+      </ol>
+    </nav>
+
+    <div class="article-wrap">
+      <aside class="toc-box" aria-label="Table of Contents">
+        <h2>Table of Contents</h2>
+        <ul>
+          <li><a href="#why-edge">1. Why Static Edge Beats Budget VPS</a></li>
+          <li><a href="#vercel-vs-cf">2. Vercel vs. Cloudflare Pages</a></li>
+          <li><a href="#headers-cwv">3. Cache &amp; Security Headers</a></li>
+          <li><a href="#dns-ssl">4. Custom Domain &amp; Full (Strict) SSL</a></li>
+        </ul>
+      </aside>
+
+      <article class="article-body">
+        <h1>Vercel &amp; Cloudflare Pages: Zero-VPS Static Hosting for 95+ PageSpeed</h1>
+        <div class="article-meta">
+          <span>By <strong>CampusStack Editorial</strong></span>
+          <span>Published: <time datetime="2026-11-26">26 November 2026</time></span>
+          <span>Reading Time: ~6 min</span>
+        </div>
+
+        <p>Renting a Virtual Private Server just to serve HTML, CSS, and client-side JavaScript adds unnecessary monthly cost, Linux patching overhead, and single-region latency. Deploying to <strong>Vercel</strong> or <strong>Cloudflare Pages</strong> serves pre-built assets directly from global edge POPs over HTTP/2 and HTTP/3 for free.</p>
+
+        <h2 id="why-edge">1. Why Edge Static Hosting Wins Core Web Vitals</h2>
+        <ul>
+          <li><strong>Near-Zero TTFB &amp; Fast LCP:</strong> Static HTML responses require zero database round-trips or PHP workers.</li>
+          <li><strong>Automatic Brotli/Gzip Compression:</strong> Both platforms compress text payloads automatically at the edge.</li>
+          <li><strong>Git-Triggered Previews:</strong> Every push to your repository builds an immutable preview URL for testing before merging to production.</li>
+        </ul>
+
+        <h2 id="vercel-vs-cf">2. Vercel vs. Cloudflare Pages Comparison</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Vercel (Hobby)</th>
+                <th>Cloudflare Pages (Free)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bandwidth</strong></td>
+                <td>100 GB/month</td>
+                <td>Unlimited static bandwidth</td>
+              </tr>
+              <tr>
+                <td><strong>Clean URLs &amp; Headers</strong></td>
+                <td>Configured via <code>vercel.json</code></td>
+                <td>Configured via <code>_headers</code> &amp; <code>_redirects</code></td>
+              </tr>
+              <tr>
+                <td><strong>SSL &amp; DNS</strong></td>
+                <td>Automatic Let's Encrypt TLS</td>
+                <td>Native Cloudflare Full (Strict) SSL</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="headers-cwv">3. Configuring Cache &amp; Security Headers</h2>
+        <p>In <code>vercel.json</code>, set <code>"cleanUrls": true</code>, <code>"trailingSlash": true</code>, and long-lived cache headers (<code>public, max-age=31536000, immutable</code>) for versioned CSS and JS files, alongside <code>X-Content-Type-Options: nosniff</code>.</p>
+
+        <h2 id="dns-ssl">4. When You Need Backend APIs Later</h2>
+        <p>If your 4th-year project later requires a stateful database or Python ML inference endpoint, keep your frontend on Vercel/Cloudflare Pages and host only the API using <a href="/blog/azure-for-students-cloud-credits-guide/">Microsoft Azure for Students ($100 credits)</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="footer-brand"><span class="brand-icon" aria-hidden="true">CS</span><span>CampusStack</span></a>
+          <p class="footer-desc">A technical AI &amp; portfolio engineering hub for Computer Science students. Verified free-tier stacks, prompt tools, and search-ready deployment guides.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tools &amp; Workbench</h3>
+          <ul>
+            <li><a href="/prompt-builder/">Prompt Engineering Workbench</a></li>
+            <li><a href="/serp-preview/">Google SERP Previewer</a></li>
+            <li><a href="/schema-generator/">JSON-LD Schema Generator</a></li>
+            <li><a href="/#tools">Free Student AI Stack</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Student Stack Guides</h3>
+          <ul>
+            <li><a href="/blog/github-copilot-student-setup-workflow/">GitHub Copilot Student</a></li>
+            <li><a href="/blog/google-notebooklm-exam-research-workflow/">Google NotebookLM</a></li>
+            <li><a href="/blog/notion-education-plan-engineering-workspace/">Notion Education OS</a></li>
+            <li><a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Vercel &amp; Cloudflare Pages</a></li>
+            <li><a href="/blog/azure-for-students-cloud-credits-guide/">Azure $100 Credits Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Platform &amp; SEO</h3>
+          <ul>
+            <li><a href="/blog/build-rank-student-tech-portfolio-seo/">Portfolio SEO Playbook</a></li>
+            <li><a href="/blog/">All Engineering Guides &rarr;</a></li>
+            <li><a href="/about/">About &amp; Team</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 CampusStack. Built by <strong>Mehul Aggarwal</strong> &amp; <strong>Anshmeet Giri</strong> (B.Tech CSE).</div>
+        <div class="footer-badges">
+          <span>Zero Paid Dependencies</span>
+          <span>Valid JSON-LD Schemas</span>
+          <span>Core Web Vitals Ready</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

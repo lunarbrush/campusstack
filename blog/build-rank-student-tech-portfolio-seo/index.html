@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Engineering Students Can Build &amp; Rank a Free Tech Portfolio Using AI &amp; SEO — CampusStack</title>
+  <meta name="description" content="A complete step-by-step guide for college students to build a fast static tech portfolio using free AI tools, structured data, and technical SEO on Vercel or Cloudflare Pages.">
+  <link rel="canonical" href="https://campusstack.example/blog/build-rank-student-tech-portfolio-seo/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- OpenGraph & Social Tags -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How Engineering Students Can Build &amp; Rank a Free Tech Portfolio Using AI &amp; SEO">
+  <meta property="og:description" content="Step-by-step guide to pairing free student AI tools with clean HTML, JSON-LD schema, and zero-cost static hosting.">
+  <meta property="og:url" content="https://campusstack.example/blog/build-rank-student-tech-portfolio-seo/">
+  <meta property="og:site_name" content="CampusStack">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+
+  <!-- JSON-LD Schema: Article & BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How Engineering Students Can Build & Rank a Free Tech Portfolio Using AI & SEO",
+        "description": "A practical guide for college students to build a fast static tech portfolio using free AI tools, technical SEO, and free static hosting.",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-11-26",
+        "author": {
+          "@type": "Organization",
+          "name": "CampusStack",
+          "url": "https://campusstack.example/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CampusStack",
+          "url": "https://campusstack.example/"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://campusstack.example/blog/build-rank-student-tech-portfolio-seo/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campusstack.example/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://campusstack.example/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Build & Rank a Free Student Tech Portfolio", "item": "https://campusstack.example/blog/build-rank-student-tech-portfolio-seo/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics 4 (Replace G-XXXXXXXXXX with your GA4 Measurement ID) -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+</head>
+<body>
+  <div class="progress-bar" id="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="CampusStack Home">
+        <span class="brand-icon" aria-hidden="true">CS</span>
+        <span>CampusStack</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/prompt-builder/">Prompt Builder</a></li>
+          <li><a href="/serp-preview/">SERP Preview</a></li>
+          <li><a href="/blog/" aria-current="page">Blog</a></li>
+          <li><a href="/about/">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li aria-current="page">Build &amp; Rank a Free Student Tech Portfolio</li>
+      </ol>
+    </nav>
+
+    <div class="article-wrap">
+      <aside class="toc-box" aria-label="Table of Contents">
+        <h2>Table of Contents</h2>
+        <ul>
+          <li><a href="#why-portfolios-stay-invisible">1. Why Student Portfolios Stay Invisible</a></li>
+          <li><a href="#free-ai-stack">2. The Zero-Cost Student AI Stack</a></li>
+          <li><a href="#keyword-intent">3. Choosing Low-Competition Keywords</a></li>
+          <li><a href="#on-page-seo">4. On-Page SEO &amp; Schema Checklist</a></li>
+          <li><a href="#static-deployment">5. Free Static Hosting &amp; Core Web Vitals</a></li>
+          <li><a href="#search-console-analytics">6. GSC, GA4 &amp; Ongoing Audits</a></li>
+        </ul>
+      </aside>
+
+      <article class="article-body">
+        <h1>How Engineering Students Can Build &amp; Rank a Free Tech Portfolio Using AI &amp; SEO</h1>
+        <div class="article-meta">
+          <span>By <strong>CampusStack Editorial</strong></span>
+          <span>Published: <time datetime="2026-11-26">26 November 2026</time></span>
+          <span>Reading Time: ~7 min</span>
+        </div>
+
+        <p>Every semester, thousands of computer science and engineering students deploy personal portfolios, GitHub repositories, and hackathon demos—only to discover that searching their own project title or niche topic on Google returns zero results. Having clean code is only half the equation; making your work discoverable through search engines requires deliberate technical structure, clear writing, and fast hosting.</p>
+
+        <p>The good news is that you do not need paid SEO suites, expensive cloud servers, or commercial subscriptions to build a search-ready site. By combining verified free AI workflows for college students with lightweight static HTML, CSS, and JavaScript, you can launch a portfolio that loads in under a second and ranks for targeted long-tail queries.</p>
+
+        <h2 id="why-portfolios-stay-invisible">1. Why Most Student Portfolios Stay Invisible on Google</h2>
+        <p>When a student site fails to appear in search results, the cause usually comes down to three avoidable mistakes:</p>
+        <ul>
+          <li><strong>Generic Titles and Thin Content:</strong> A homepage titled "Home | My Portfolio" with three project screenshots gives search crawlers almost no topical context.</li>
+          <li><strong>Heavy Client-Side Bloat:</strong> Oversized JavaScript bundles, unoptimized images, and layout shifts hurt mobile Core Web Vitals, especially on slower campus Wi-Fi or 4G connections.</li>
+          <li><strong>Missing Technical Signals:</strong> Without an XML sitemap, canonical tags, or structured data, search engines take much longer to understand and index your pages.</li>
+        </ul>
+
+        <h2 id="free-ai-stack">2. The Zero-Cost Student AI Stack</h2>
+        <p>Before writing a single line of HTML, set up a verified free toolkit so you can draft documentation, debug layouts, and organize research faster. Below is a comparison of the core tools featured on our <a href="/">CampusStack homepage</a> that require zero upfront payment:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tool</th>
+                <th>Free / Student Access</th>
+                <th>Best Portfolio Use Case</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>GitHub Copilot Student</strong></td>
+                <td>Free via GitHub Student Developer Pack (verified ID/email)</td>
+                <td>Unlimited code completions in VS Code &amp; monthly chat credits for debugging</td>
+              </tr>
+              <tr>
+                <td><strong>Google NotebookLM</strong></td>
+                <td>Free tier (up to 100 notebooks, 50 sources each)</td>
+                <td>Synthesizing project docs, lecture PDFs, and study guides</td>
+              </tr>
+              <tr>
+                <td><strong>Notion Education</strong></td>
+                <td>Free upgraded workspace with school email</td>
+                <td>Planning content calendars and keyword-to-page maps</td>
+              </tr>
+              <tr>
+                <td><strong>Vercel / Cloudflare Pages</strong></td>
+                <td>Free static hosting with HTTPS &amp; CDN</td>
+                <td>Deploying fast static HTML/CSS/JS portfolios with zero VPS cost</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Using Structured Prompts Instead of Generic Output</h3>
+        <p>Copy-pasting generic AI paragraphs onto a website creates thin, repetitive pages that struggle to rank. Instead, feed your real project architecture, benchmarks, and edge cases into a structured prompt—such as the templates inside our <a href="/prompt-builder/">Student AI Prompt Builder</a>—and verify every technical claim before publishing.</p>
+
+        <h2 id="keyword-intent">3. Choosing Low-Competition Keywords That Students Can Actually Rank For</h2>
+        <p>Competing for broad terms like "best AI tools" or "web developer portfolio" is unrealistic for a brand-new domain. Instead, focus on specific, low-difficulty long-tail keywords where search intent is clear:</p>
+        <ul>
+          <li><strong>Informational Queries:</strong> Phrases like <em>"free AI tools for engineering students"</em> or <em>"how to host a static portfolio for free"</em> match step-by-step tutorials and comparison tables.</li>
+          <li><strong>Tool-Specific Queries:</strong> Queries like <em>"student AI prompt builder"</em> or <em>"GitHub Copilot student setup"</em> attract visitors looking for immediate, practical utility.</li>
+        </ul>
+        <p>When researching tools to audit your keyword choices and on-page tags, exploring <a href="https://seonalabs.com" data-track-outbound="true">curated SEO tool directories</a> helps students discover free, lightweight utilities for checking metadata, sitemaps, and search readiness without paying for enterprise suites.</p>
+
+        <p>Assign exactly one primary keyword per URL—for example, mapping your tool-hub query to the homepage and your tutorial query to a dedicated blog article—so your own pages never compete against each other (keyword cannibalization).</p>
+
+        <h2 id="on-page-seo">4. On-Page SEO &amp; Schema Markup Checklist</h2>
+        <p>Every page on a static student site should follow a clean semantic hierarchy. According to the official <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" data-track-outbound="true">Google SEO Starter Guide</a>, descriptive page titles, logical heading structure, and helpful, people-first content remain foundational for helping search engines understand and display your pages accurately.</p>
+
+        <h3>Essential Elements on Every Page</h3>
+        <ul>
+          <li><strong>Unique Title &amp; Meta Description:</strong> Keep titles concise and descriptive, and write meta descriptions that summarize the exact value of the page.</li>
+          <li><strong>Single H1 &amp; Nested H2/H3s:</strong> Use one clear <code>&lt;h1&gt;</code> per page, followed by scannable <code>&lt;h2&gt;</code> and <code>&lt;h3&gt;</code> subheadings.</li>
+          <li><strong>Clean URL Slugs:</strong> Prefer readable paths like <code>/prompt-builder/</code> and <code>/blog/build-rank-student-tech-portfolio-seo/</code> over query strings or random IDs.</li>
+          <li><strong>Internal Linking:</strong> Connect your <a href="/">homepage</a>, <a href="/about/">About Us page</a>, interactive tools, and blog guides using descriptive anchor text.</li>
+          <li><strong>JSON-LD Structured Data:</strong> Embed <code>Organization</code>, <code>WebSite</code>, <code>BreadcrumbList</code>, and <code>Article</code> schema in your document head and validate it with Google's Rich Results Test.</li>
+        </ul>
+
+        <div class="callout">
+          <strong>Quick Tip:</strong> Always test your live article URL in Google's Rich Results Test after deploying to confirm that your <code>Article</code> and <code>BreadcrumbList</code> JSON-LD blocks parse with zero errors.
+        </div>
+
+        <h2 id="static-deployment">5. Free Static Hosting &amp; Core Web Vitals</h2>
+        <p>For student projects, static hosting on <strong>Vercel</strong> or <strong>Cloudflare Pages</strong> removes the cost and maintenance overhead of managing a Virtual Private Server while delivering strong Core Web Vitals:</p>
+        <ul>
+          <li><strong>Largest Contentful Paint (LCP):</strong> Without database queries or heavy theme frameworks, static HTML renders the hero headline almost immediately.</li>
+          <li><strong>Interaction to Next Paint (INP):</strong> Small, deferred JavaScript files keep button clicks, category filters, and form generators snappy.</li>
+          <li><strong>Cumulative Layout Shift (CLS):</strong> Defining clean CSS grids and inline SVG dimensions prevents elements from jumping while the page loads.</li>
+        </ul>
+        <p>Once your site is live over HTTPS, benchmark the mobile homepage on both Google PageSpeed Insights and GTmetrix, then compress any screenshots to WebP and enable long-lived cache headers for static CSS and JS assets.</p>
+
+        <h2 id="search-console-analytics">6. Connecting Google Search Console, GA4 &amp; Running Audits</h2>
+        <p>Publishing your site is day zero—not the finish line. As soon as your domain resolves over HTTPS:</p>
+        <ol>
+          <li><strong>Verify Google Search Console (GSC):</strong> Use DNS TXT verification (which stays intact across static hosts) and submit your <code>sitemap.xml</code> file.</li>
+          <li><strong>Request Indexing:</strong> Inspect your homepage and blog URL in GSC so Google discovers and crawls them promptly.</li>
+          <li><strong>Install Google Analytics 4 (GA4):</strong> Add your <code>G-...</code> measurement tag and configure at least one custom event (such as tracking prompt generation or outbound resource clicks) to measure real engagement.</li>
+          <li><strong>Run a Technical Crawl Audit:</strong> Use a free crawler like Screaming Frog (free up to 500 URLs) or Ahrefs Webmaster Tools to catch broken links, missing alt attributes, or duplicate meta tags before they impact rankings.</li>
+        </ol>
+
+        <p>By pairing verified free AI tools with clean static engineering and disciplined technical SEO, any student can build a fast, credible online presence that stands out both to search engines and to future recruiters.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="footer-brand"><span class="brand-icon" aria-hidden="true">CS</span><span>CampusStack</span></a>
+          <p class="footer-desc">A technical AI &amp; portfolio engineering hub for Computer Science students. Verified free-tier stacks, prompt tools, and search-ready deployment guides.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tools &amp; Workbench</h3>
+          <ul>
+            <li><a href="/prompt-builder/">Prompt Engineering Workbench</a></li>
+            <li><a href="/serp-preview/">Google SERP Previewer</a></li>
+            <li><a href="/schema-generator/">JSON-LD Schema Generator</a></li>
+            <li><a href="/#tools">Free Student AI Stack</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Student Stack Guides</h3>
+          <ul>
+            <li><a href="/blog/github-copilot-student-setup-workflow/">GitHub Copilot Student</a></li>
+            <li><a href="/blog/google-notebooklm-exam-research-workflow/">Google NotebookLM</a></li>
+            <li><a href="/blog/notion-education-plan-engineering-workspace/">Notion Education OS</a></li>
+            <li><a href="/blog/vercel-cloudflare-pages-static-portfolio-seo/">Vercel &amp; Cloudflare Pages</a></li>
+            <li><a href="/blog/azure-for-students-cloud-credits-guide/">Azure $100 Credits Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Platform &amp; SEO</h3>
+          <ul>
+            <li><a href="/blog/build-rank-student-tech-portfolio-seo/">Portfolio SEO Playbook</a></li>
+            <li><a href="/blog/">All Engineering Guides &rarr;</a></li>
+            <li><a href="/about/">About &amp; Team</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 CampusStack. Built by <strong>Mehul Aggarwal</strong> &amp; <strong>Anshmeet Giri</strong> (B.Tech CSE).</div>
+        <div class="footer-badges">
+          <span>Zero Paid Dependencies</span>
+          <span>Valid JSON-LD Schemas</span>
+          <span>Core Web Vitals Ready</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
